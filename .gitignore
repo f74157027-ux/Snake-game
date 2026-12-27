@@ -1,0 +1,11 @@
+raylib/
+*.exe
+*.o
+*.out
+*.wasm
+*.js
+*.data
+*.html
+assets/bg/*.jpg
+.DS_Store
+Thumbs.db
